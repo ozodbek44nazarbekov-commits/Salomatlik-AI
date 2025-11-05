@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sog‘lom Hayot AI 2.0 🌿</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🌿 Sog‘lom Hayot AI 2.0</h1>
+    <p class="subtitle">Sog‘lom tana, tiniq ong, baxtli hayot 💫</p>
+
+    <div class="input-box">
+      <label>💧 Suv ichgan miqdoring (litr):</label>
+      <input type="number" id="water" placeholder="Masalan: 2.5">
+
+      <label>😴 Uyqu soating:</label>
+      <input type="number" id="sleep" placeholder="Masalan: 8">
+
+      <label>🏋️ Mashq va harakat (daqiqalarda):</label>
+      <input type="number" id="exercise" placeholder="Masalan: 30">
+
+      <label>🍎 Ovqatlanish sifati:</label>
+      <select id="food">
+        <option value="yaxshi">Sog‘lom</option>
+        <option value="o‘rtacha">O‘rtacha</option>
+        <option value="yomon">Nosog‘lom</option>
+      </select>
+
+      <label>🧠 Stress darajasi:</label>
+      <select id="stress">
+        <option value="past">Past</option>
+        <option value="o‘rtacha">O‘rtacha</option>
+        <option value="yuqori">Yuqori</option>
+      </select>
+
+      <label>🧘‍♂️ Meditatsiya yoki dam olish:</label>
+      <select id="relax">
+        <option value="ha">Ha</option>
+        <option value="yo‘q">Yo‘q</option>
+      </select>
+
+      <label>📱 Ekran qarshisida o‘tkazilgan vaqt (soat):</label>
+      <input type="number" id="screen" placeholder="Masalan: 3">
+
+      <label>😃 Bugungi kayfiyating:</label>
+      <select id="mood">
+        <option value="yaxshi">😊 Yaxshi</option>
+        <option value="o‘rtacha">😐 O‘rtacha</option>
+        <option value="yomon">😔 Yomon</option>
+      </select>
+
+      <button onclick="hisobla()">Hisobla 💡</button>
+    </div>
+
+    <div class="result-box" id="natija"></div>
+
+    <canvas id="chart"></canvas>
+
+    <footer>
+      <p>💚 AI maslahatlari bilan sog‘lom qoling — Sog‘lom Hayot AI 2.0</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
